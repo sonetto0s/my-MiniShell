@@ -16,6 +16,7 @@ ciallo        :)
     新增pipe管道机制
 
 ## 目录结构
+```
 MiniShell
 .
 ├── build
@@ -39,14 +40,16 @@ MiniShell
     ├── parser.c
     ├── signals.c
     └── utils.c
-
+```
 
 ## 编译方式
+```
     bash
 使用 Makefile :
     make
 清理生成文件 :
     make clean
+```
 
 ## 运行
     ./shell
