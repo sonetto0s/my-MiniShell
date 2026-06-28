@@ -1,0 +1,15 @@
+# VS Code
+.vscode/
+*.log
+shell
+
+# 编译产物
+*.o
+*.exe
+filemanager
+# 可执行文件
+minishell
+*.out
+
+
+*~
